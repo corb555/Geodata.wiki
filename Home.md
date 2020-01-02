@@ -45,7 +45,8 @@ Prerequisites: Python 3.6 or higher
 ./Example.py   
 This will do four sample lookups.
 
-2. Review the documentation at [corb555.github.io/Geodata/](https://corb555.github.io/Geodata/)   
+2. Review the documentation at [corb555.github.io/Geodata/](https://corb555.github.io/Geodata/)  
+Start with the geodata.Geodata module 
 
 <a name="match"></a>
 ## Matching Guidelines:  
