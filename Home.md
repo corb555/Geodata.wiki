@@ -43,7 +43,7 @@ Prerequisites: Python 3.6 or higher
 
 1. Run the example file:   
 ./Example.py   
-This will do four sample lookups.
+This will build the local database and do four sample lookups.
 
 2. Review the documentation at [corb555.github.io/Geodata/](https://corb555.github.io/Geodata/)  
 Start with the geodata.Geodata module 
