@@ -34,7 +34,7 @@ Prerequisites: Python 3.6 or higher
   `pip3 install geodata --upgrade`  
 1.  Linux: Bring up the Terminal and type:   
   `sudo pip3 install geodata --upgrade`    
-1. Go to [geonames.org](https://download.geonames.org/export/dump/) and download the files below, unzip them and install in the specified folder  
+1. Go to [geonames.org](https://download.geonames.org/export/dump/) and download the files below, unzip them and install in the specified folder.  Be sure to read and follow their usage requirements.  If you find their data useful, please consider a donation.  
 *  allcountries.zip  
 *  alternateNamesV2.txt (Be sure to get V2, not V1)  
 
@@ -43,9 +43,37 @@ Prerequisites: Python 3.6 or higher
 
 1. Run the example file:   
 ./Example.py   
-This will build the local database and do four sample lookups.
+This will build the local database and do some sample lookups.  
 
-2. Review the documentation at [corb555.github.io/Geodata/](https://corb555.github.io/Geodata/)  
+2. You should see something like this:  
+
+> INFO geodata.DB._connect 71: DB /Users/user01/example/cache/geodata.db connected  
+> INFO geodata.GeodataBuild.open_geodb 157: Geoname entries = 37,096  
+>    Best match for 12 baker st, Manchester, , England:  
+>  Manchester, Manchester, England, United Kingdom  Prefix=12 baker,  Score=21  
+
+>    Best match for eddinburg,,scotland:  
+>  Edinburgh, Edinburgh, Scotland, United Kingdom  Prefix= Score=18  
+
+>    Best match for cant* cath*,england:  
+>  Canterbury Cathedral, Kent, England, United Kingdom  Prefix= Score=-17  
+
+>    Best match for d*,--feature=CSTL,--iso=GB:  
+>  Deal Castle, Kent, England, United Kingdom  Prefix= Score=21  
+
+>    Best match for cardiff, wales:  
+>  Cardiff, Wales, United Kingdom  Prefix= Score=10  
+
+>    Best match for carddif, scotland:  
+>  Cardiff, Cardiff, Wales, United Kingdom  Prefix=scotland,  Score=36  
+
+>    Best match for lindering, wales:  
+>  Llandyrnog, Denbighshire, Wales, United Kingdom  Prefix= Score=48  
+
+>    Best match for phoenix, england:  
+> NO MATCH  
+
+3. Review the documentation at [corb555.github.io/Geodata/](https://corb555.github.io/Geodata/)  
 Start with the geodata.Geodata module 
 
 <a name="match"></a>
