@@ -4,9 +4,8 @@ Geodata provides a gazeteer based on geonames.org data hosted in a local sqlite3
 
 ### Contents  
 [Features](#features)  
-[Overview](#overview)  
 [Installation](#installation)    
-[Geodata Usage](#geofinder)   
+[Geodata Usage](#geodata)   
 [Matching Guidelines](#match)   
 [Notes](#notes)    
 [Adding Missing Locations](#missing)  
