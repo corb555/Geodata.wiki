@@ -51,25 +51,25 @@ This will build the local database and do some sample lookups.
 > INFO geodata.GeodataBuild.open_geodb 157: Geoname entries = 37,096  
 >    Best match for 12 baker st, Manchester, , England:  
 >  Manchester, Manchester, England, United Kingdom  Prefix=12 baker,  Score=21  
-
+>
 >    Best match for eddinburg,,scotland:  
 >  Edinburgh, Edinburgh, Scotland, United Kingdom  Prefix= Score=18  
-
+>
 >    Best match for cant* cath*,england:  
 >  Canterbury Cathedral, Kent, England, United Kingdom  Prefix= Score=-17  
-
+>
 >    Best match for d*,--feature=CSTL,--iso=GB:  
 >  Deal Castle, Kent, England, United Kingdom  Prefix= Score=21  
-
+>
 >    Best match for cardiff, wales:  
 >  Cardiff, Wales, United Kingdom  Prefix= Score=10  
-
+>
 >    Best match for carddif, scotland:  
 >  Cardiff, Cardiff, Wales, United Kingdom  Prefix=scotland,  Score=36  
-
+>
 >    Best match for lindering, wales:  
 >  Llandyrnog, Denbighshire, Wales, United Kingdom  Prefix= Score=48  
-
+>
 >    Best match for phoenix, england:  
 > NO MATCH  
 
