@@ -14,11 +14,12 @@ Geodata provides a gazeteer based on geonames.org data hosted in a local sqlite3
 
 <a name="features"></a>
 ## Features
-* Rich global place name database from geonames.org optimized for Genealogy including cemeteries, historic locations, and religious locations.
+* Rich global place name database from geonames.org 
 * Provides latitude/longitude 
 * Wildcard search of place database
 * Phonetic search of place database
-* Search of place database with feature type (e.g. cemeteries, churches)
+* Word search
+* Search of place database by feature type (e.g. mountains, large city, cemeteries, churches, etc)
 * Ranks results based on closeness to search term   
 
 
